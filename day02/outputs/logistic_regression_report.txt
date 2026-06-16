@@ -1,0 +1,31 @@
+accuracy:
+0.9667
+
+balanced_accuracy:
+0.9667
+
+precision_macro:
+0.9697
+
+recall_macro:
+0.9667
+
+f1_macro:
+0.9666
+
+confusion_matrix:
+[[10, 0, 0], [0, 9, 1], [0, 0, 10]]
+
+report_dict:
+{'0': {'precision': 1.0, 'recall': 1.0, 'f1-score': 1.0, 'support': 10.0}, '1': {'precision': 1.0, 'recall': 0.9, 'f1-score': 0.9473684210526315, 'support': 10.0}, '2': {'precision': 0.9090909090909091, 'recall': 1.0, 'f1-score': 0.9523809523809523, 'support': 10.0}, 'accuracy': 0.9666666666666667, 'macro avg': {'precision': 0.9696969696969697, 'recall': 0.9666666666666667, 'f1-score': 0.9665831244778612, 'support': 30.0}, 'weighted avg': {'precision': 0.9696969696969696, 'recall': 0.9666666666666667, 'f1-score': 0.9665831244778613, 'support': 30.0}}
+
+report:
+              precision    recall  f1-score   support
+
+           0     1.0000    1.0000    1.0000        10
+           1     1.0000    0.9000    0.9474        10
+           2     0.9091    1.0000    0.9524        10
+
+    accuracy                         0.9667        30
+   macro avg     0.9697    0.9667    0.9666        30
+weighted avg     0.9697    0.9667    0.9666        30
